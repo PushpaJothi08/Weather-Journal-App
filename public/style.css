@@ -1,0 +1,16 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+.card {
+  border-radius: 15px;
+}
+.entry-card {
+  background: rgb(20, 3, 3);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgb(239, 238, 238);
+  margin-bottom: 15px;
+}
+#weatherInfo {
+  font-size: 1.1em;
+}
